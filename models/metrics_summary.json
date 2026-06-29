@@ -1,0 +1,8 @@
+{
+    "PavementNetMT": {
+        "test_accuracy": 73.0,
+        "test_iou": 0.19714510117124007,
+        "report_str": "                 precision    recall  f1-score   support\n\n        asphalt       0.87      0.78      0.82        50\n    cobblestone       0.65      0.80      0.71        50\n      compacted       0.54      0.62      0.58        50\n       concrete       0.70      0.56      0.62        50\nconcrete plates       0.69      0.92      0.79        50\n          grass       1.00      0.96      0.98        50\n         gravel       0.68      0.76      0.72        50\n         ground       0.98      0.94      0.96        50\n  paving stones       0.71      0.58      0.64        50\n           sett       0.53      0.38      0.44        50\n\n       accuracy                           0.73       500\n      macro avg       0.73      0.73      0.73       500\n   weighted avg       0.73      0.73      0.73       500\n",
+        "parameters_count": 1321451
+    }
+}
